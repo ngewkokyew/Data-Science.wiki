@@ -1,0 +1,6 @@
+$$\begin{aligned}
+    &\operatorname{L}_{\text{single}} (A, B) = \operatorname*{min}_{x \in A, y \in B} Dis (x, y) \\
+    &\operatorname{L}_{\text{double}} (A, B) = \operatorname*{max}_{x \in A, y \in B} Dis (x, y) \\
+    &\operatorname{L}_{\text{average}} (A, B) = \frac{\displaystyle\sum_{x\in A, y\in B}Dis (x, y)}{|A|\cdot|B|}\\
+    &\operatorname{L}_{\text{centroid}} (A, B) = 
+    Dis(\frac{\displaystyle\sum_{x\in A}x}{|A|},\frac{\displaystyle\sum_{y\in B}y}{|B|})\end{aligned}$$
